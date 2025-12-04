@@ -1,0 +1,7 @@
+# Ignore generated CSVs and DB (can be rebuilt)
+data/*.csv
+windfarm.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+

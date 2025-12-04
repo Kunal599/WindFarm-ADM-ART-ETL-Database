@@ -1,0 +1,6 @@
+turbine_id,turbine_name,farm_id,capacity_kw,hub_height_m,rotor_diameter_m,commissioned_on
+1,T1-FarmA,1,2000,100,110,2023-01-15
+2,T2-FarmA,1,2000,100,110,2023-01-15
+3,T3-FarmA,1,2000,100,110,2023-01-15
+4,T4-FarmB,2,2500,105,115,2022-11-10
+5,T5-FarmB,2,2500,105,115,2022-11-10
